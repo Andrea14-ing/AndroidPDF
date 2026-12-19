@@ -31,13 +31,6 @@ Usa il `PdfRenderer` integrato in Android: nessuna libreria PDF esterna, APK rel
 ./gradlew testDebugUnitTest
 ```
 
-## Versione finale (firmata)
-```bash
-./crea-chiave.sh               # la prima volta chiede la password e crea la chiave; poi compila
-```
-Produce `PdfReader-1.0.apk`. La chiave è in `~/.android/keys/pdfreader-release.jks`,
-la password in `keystore.properties` (escluso da git): conservarne una copia, servono per
-gli aggiornamenti. Per una nuova versione aumentare `versionCode` in `app/build.gradle.kts`.
 
 ## Autore
 Andrea A ([Andrea14-ing](https://github.com/Andrea14-ing))
