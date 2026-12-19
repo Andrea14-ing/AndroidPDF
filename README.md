@@ -38,3 +38,18 @@ Usa il `PdfRenderer` integrato in Android: nessuna libreria PDF esterna, APK rel
 Produce `PdfReader-1.0.apk`. La chiave è in `~/.android/keys/pdfreader-release.jks`,
 la password in `keystore.properties` (escluso da git): conservarne una copia, servono per
 gli aggiornamenti. Per una nuova versione aumentare `versionCode` in `app/build.gradle.kts`.
+
+## Autore
+Andrea A ([Andrea14-ing](https://github.com/Andrea14-ing))
+
+## Licenza
+Copyright (C) 2026 Andrea A.
+
+Questo programma è software libero: puoi ridistribuirlo e/o modificarlo secondo i termini della
+**GNU General Public License** pubblicata dalla Free Software Foundation, versione 3 o
+(a tua scelta) qualsiasi versione successiva. È distribuito nella speranza che sia utile, ma
+SENZA ALCUNA GARANZIA. Il testo completo è nel file [LICENSE](LICENSE).
+
+I file `ui/theme/Color.kt` e `ui/theme/Theme.kt` derivano dal modello di progetto di Android
+(© The Android Open Source Project, licenza Apache 2.0, compatibile con la GPL v3) e ne
+mantengono l'intestazione.

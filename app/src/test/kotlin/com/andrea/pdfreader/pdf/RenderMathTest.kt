@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Andrea A (Andrea14-ing)
+
 package com.andrea.pdfreader.pdf
 
 import org.junit.Assert.assertEquals
