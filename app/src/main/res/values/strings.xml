@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">PDF Reader</string>
+    <string name="action_open">Apri PDF</string>
+    <string name="action_save">Salva copia</string>
+    <string name="action_share">Condividi</string>
+    <string name="action_goto">Vai alla pagina</string>
+    <string name="action_go">Vai</string>
+    <string name="action_cancel">Annulla</string>
+    <string name="empty_title">Nessun documento aperto</string>
+    <string name="empty_hint">Apri un PDF dal telefono, oppure aprilo da un\'altra app con «Apri con».</string>
+    <string name="page_indicator">%1$d / %2$d</string>
+    <string name="page_label">Pagina %1$d</string>
+    <string name="goto_hint">Numero di pagina (1–%1$d)</string>
+    <string name="share_title">Condividi PDF</string>
+    <string name="msg_saved">Documento salvato</string>
+    <string name="err_save">Salvataggio non riuscito: %1$s</string>
+    <string name="err_share">Condivisione non riuscita: %1$s</string>
+    <string name="err_open">Impossibile aprire il PDF: %1$s</string>
+    <string name="err_password">Il PDF è protetto da password e non può essere aperto.</string>
+    <string name="err_permission">Permesso di lettura negato: riapri il file dal selettore.</string>
+    <string name="err_empty">Il PDF non contiene pagine.</string>
+    <string name="action_search">Cerca</string>
+    <string name="search_hint">Cerca nel documento</string>
+    <string name="search_close">Chiudi ricerca</string>
+    <string name="search_prev">Risultato precedente</string>
+    <string name="search_next">Risultato successivo</string>
+    <string name="search_none">Nessun risultato</string>
+    <string name="search_counter">%1$d / %2$d</string>
+    <string name="search_unsupported">La ricerca richiede Android 15, oppure Android 12–14 con gli aggiornamenti di sistema di Google Play.</string>
+</resources>
